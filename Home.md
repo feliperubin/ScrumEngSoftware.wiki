@@ -13,12 +13,4 @@ Backlog do Produto:
 
 
 
-Modelo do Banco de Dados:
-
-![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/ModelagemBD/Diagrama.png?raw=true)
-
-
-
-
-
 [![Throughput Graph](https://graphs.waffle.io/Felipe-Rubin/ScrumEngSoftware/throughput.svg)](https://waffle.io/Felipe-Rubin/ScrumEngSoftware/metrics/throughput)
