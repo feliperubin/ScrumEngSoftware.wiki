@@ -1,5 +1,6 @@
 O objetivo desse software é ser um aplicativo para concierge, onde é possível contratar e exercer serviços. O usuário pode buscar por seus serviços, tanto os que está contratando ou exercendo, em uma tela de gerenciamento. É possível tanto publicar serviços quanto buscar serviços que já foram publicados.
 ***
+<img src="https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/ConciergeIMG.png" width="48">
 
 ![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/ConciergeIMG.png?raw=true)
 
