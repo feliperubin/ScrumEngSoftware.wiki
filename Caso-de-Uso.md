@@ -2,7 +2,7 @@
 
 ![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/LoginIMG.png?raw=true)
 
-![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/PerfilIMG.png?raw=true)
+![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/PerfilIMG2.png?raw=true)
 
 ![](https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/PedidoIMG.png?raw=true)
 
