@@ -1,5 +1,4 @@
 <div style="text-align:center"><img src ="https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/ConciergeIMG.png" width="200px"/></div>
-<div style="text-align:center"><img src ="https://github.com/Felipe-Rubin/ScrumEngSoftware/blob/master/Images/ConciergeIMG.png" width="200px"/></div>
 
 Concierge App é um aplicativo, onde é possível contratar e exercer serviços. O usuário pode buscar por seus serviços, tanto os que está contratando ou exercendo, em uma tela de gerenciamento. É possível tanto publicar serviços quanto buscar serviços que já foram publicados.
 ***
